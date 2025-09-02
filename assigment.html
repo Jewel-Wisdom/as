@@ -1,0 +1,12 @@
+<h2>Java script error handling</h2>
+<p> this example explains how to use catch to display error</p>
+<p id="result"></p>
+<script>
+    product = (a,b) => a*b;
+    try{
+        document.getElementById("result").innerHTML = a;
+    }
+    catch(err) {
+       document.getElementById("result").innerHTML = err.message; 
+    }
+</script>
